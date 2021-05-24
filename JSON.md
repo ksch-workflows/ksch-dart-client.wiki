@@ -4,6 +4,7 @@
 - https://pub.dev/documentation/json_serializable/latest/
 - https://pub.dev/documentation/json_annotation/latest/json_annotation/json_annotation-library.html
   - [`@JsonValue`](https://pub.dev/documentation/json_annotation/latest/json_annotation/JsonValue-class.html)
+  - [`@JsonKey`](https://pub.dev/documentation/json_annotation/latest/json_annotation/JsonKey-class.html)
 # De-serialization
 
 - https://flutter.dev/docs/development/data-and-backend/json
